@@ -1,0 +1,4 @@
+npm install i18next i18next-fs-backend
+npm i -D typescript @types/node @types/express  @types/cors  ts-node nodemon tsx
+npm i express dotenv cors helmet 
+npx tsc --init
